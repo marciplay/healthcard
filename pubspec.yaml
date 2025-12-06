@@ -1,0 +1,32 @@
+name: health_map
+description: Карта объектов здоровья
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Основные зависимости
+  cupertino_icons: ^1.0.6
+  provider: ^6.1.1
+  flutter_map: ^6.1.1
+  latlong2: ^0.9.0
+
+  # HTTP клиент
+  http: ^1.1.0
+
+  # Дополнительные зависимости (если нужны)
+  image_picker: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
